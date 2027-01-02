@@ -594,3 +594,5 @@ Grand queue increment 484: Oyster reef visitor depth (plan/simulation) — v3.21
 Grand queue increment 485: Cliff path visitor depth (plan/simulation) — v3.2174.0 (local snapshot, awaiting publication).
 
 Grand queue increment 486: Shingle beach visitor depth (plan/simulation) — v3.2175.0 (local snapshot, awaiting publication).
+
+Grand queue increment 487: Salt pan visitor depth (plan/simulation) — v3.2176.0 (local snapshot, awaiting publication).
