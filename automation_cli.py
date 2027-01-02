@@ -916,6 +916,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("fen-reserve-depth", help="fen reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("raised-bog-reserve-depth", help="raised bog reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("blanket-bog-reserve-depth", help="blanket bog reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("chalk-grassland-reserve-depth", help="chalk grassland reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2399,6 +2400,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "blanket-bog-reserve-depth":
             import automation_blanket_bog_reserve_depth as _m
             _print_json({"catalog": _m.blanket_bog_reserve_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "chalk-grassland-reserve-depth":
+            import automation_chalk_grassland_reserve_depth as _m
+            _print_json({"catalog": _m.chalk_grassland_reserve_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),

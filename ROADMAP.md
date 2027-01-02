@@ -606,3 +606,5 @@ Grand queue increment 490: Fen reserve depth (plan/simulation) — v3.2179.0 (lo
 Grand queue increment 491: Raised bog reserve depth (plan/simulation) — v3.2180.0 (local snapshot, awaiting publication).
 
 Grand queue increment 492: Blanket bog reserve depth (plan/simulation) — v3.2181.0 (local snapshot, awaiting publication).
+
+Grand queue increment 493: Chalk grassland reserve depth (plan/simulation) — v3.2182.0 (local snapshot, awaiting publication).
