@@ -1141,3 +1141,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 494. [x] Increment 494: Limestone pavement visitor depth (plan/simulation) — v3.2183.0, 25 new tests, snapshot.
 
 495. [x] Increment 495: Ancient hedgerow visitor depth (plan/simulation) — v3.2184.0, 25 new tests, snapshot.
+
+496. [x] Increment 496: Orchard meadow visitor depth (plan/simulation) — v3.2185.0, 25 new tests, snapshot.
