@@ -1091,3 +1091,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 469. [x] Increment 469: Allotment gardens depth (plan/simulation) — v3.2158.0, 25 new tests, snapshot.
 
 470. [x] Increment 470: Rain garden depth (plan/simulation) — v3.2159.0, 25 new tests, snapshot.
+
+471. [x] Increment 471: Pollinator garden depth (plan/simulation) — v3.2160.0, 25 new tests, snapshot.
