@@ -895,6 +895,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("allotment-gardens-depth", help="allotment gardens depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("rain-garden-depth", help="rain garden depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("pollinator-garden-depth", help="pollinator garden depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("night-sky-reserve-depth", help="night sky reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2315,6 +2316,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "pollinator-garden-depth":
             import automation_pollinator_garden_depth as _m
             _print_json({"catalog": _m.pollinator_garden_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "night-sky-reserve-depth":
+            import automation_night_sky_reserve_depth as _m
+            _print_json({"catalog": _m.night_sky_reserve_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),
