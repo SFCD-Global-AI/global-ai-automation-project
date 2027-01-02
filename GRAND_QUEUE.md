@@ -1155,3 +1155,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 501. [x] Increment 501: Aqueduct visitor depth (plan/simulation) — v3.2190.0, 25 new tests, snapshot.
 
 502. [x] Increment 502: Viaduct visitor depth (plan/simulation) — v3.2191.0, 25 new tests, snapshot.
+
+503. [x] Increment 503: Harbour wall visitor depth (plan/simulation) — v3.2192.0, 25 new tests, snapshot.
