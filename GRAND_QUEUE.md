@@ -1145,3 +1145,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 496. [x] Increment 496: Orchard meadow visitor depth (plan/simulation) — v3.2185.0, 25 new tests, snapshot.
 
 497. [x] Increment 497: Village pond visitor depth (plan/simulation) — v3.2186.0, 25 new tests, snapshot.
+
+498. [x] Increment 498: Mill pond visitor depth (plan/simulation) — v3.2187.0, 25 new tests, snapshot.
