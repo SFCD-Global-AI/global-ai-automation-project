@@ -588,3 +588,5 @@ Grand queue increment 481: Demo feedback link depth (plan/simulation) — v3.217
 Grand queue increment 482: Kelp forest visitor depth (plan/simulation) — v3.2171.0 (local snapshot, awaiting publication).
 
 Grand queue increment 483: Seagrass meadow visitor depth (plan/simulation) — v3.2172.0 (local snapshot, awaiting publication).
+
+Grand queue increment 484: Oyster reef visitor depth (plan/simulation) — v3.2173.0 (local snapshot, awaiting publication).
