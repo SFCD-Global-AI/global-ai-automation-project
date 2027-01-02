@@ -638,3 +638,5 @@ Grand queue increment 506: Bandstand park depth (plan/simulation) — v3.2195.0 
 Grand queue increment 507: Village green depth (plan/simulation) — v3.2196.0 (local snapshot, awaiting publication).
 
 Grand queue increment 508: Market cross visitor depth (plan/simulation) — v3.2197.0 (local snapshot, awaiting publication).
+
+Grand queue increment 509: Pocket park depth (plan/simulation) — v3.2198.0 (local snapshot, awaiting publication).

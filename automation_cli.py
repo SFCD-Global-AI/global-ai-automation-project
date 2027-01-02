@@ -932,6 +932,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("bandstand-park-depth", help="bandstand park depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("village-green-depth", help="village green depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("market-cross-visitor-depth", help="market cross visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("pocket-park-depth", help="pocket park depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2463,6 +2464,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "market-cross-visitor-depth":
             import automation_market_cross_visitor_depth as _m
             _print_json({"catalog": _m.market_cross_visitor_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "pocket-park-depth":
+            import automation_pocket_park_depth as _m
+            _print_json({"catalog": _m.pocket_park_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),
