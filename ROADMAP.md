@@ -628,3 +628,5 @@ Grand queue increment 501: Aqueduct visitor depth (plan/simulation) — v3.2190.
 Grand queue increment 502: Viaduct visitor depth (plan/simulation) — v3.2191.0 (local snapshot, awaiting publication).
 
 Grand queue increment 503: Harbour wall visitor depth (plan/simulation) — v3.2192.0 (local snapshot, awaiting publication).
+
+Grand queue increment 504: Pier visitor depth (plan/simulation) — v3.2193.0 (local snapshot, awaiting publication).
