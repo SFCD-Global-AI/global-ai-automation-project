@@ -566,3 +566,5 @@ Grand queue increment 470: Rain garden depth (plan/simulation) — v3.2159.0 (lo
 Grand queue increment 471: Pollinator garden depth (plan/simulation) — v3.2160.0 (local snapshot, awaiting publication).
 
 Grand queue increment 472: Night sky reserve depth (plan/simulation) — v3.2161.0 (local snapshot, awaiting publication).
+
+Grand queue increment 473: Dark sky park depth (plan/simulation) — v3.2162.0 (local snapshot, awaiting publication).
