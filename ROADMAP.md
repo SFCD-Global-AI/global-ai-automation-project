@@ -642,3 +642,5 @@ Grand queue increment 508: Market cross visitor depth (plan/simulation) — v3.2
 Grand queue increment 509: Pocket park depth (plan/simulation) — v3.2198.0 (local snapshot, awaiting publication).
 
 Grand queue increment 510: Sensory garden depth (plan/simulation) — v3.2199.0 (local snapshot, awaiting publication).
+
+Grand queue increment 511: Therapeutic garden depth (plan/simulation) — v3.2200.0 (local snapshot, awaiting publication).
