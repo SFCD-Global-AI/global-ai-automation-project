@@ -1,5 +1,5 @@
 name: Release branches
-# retry
+# retry 2
 
 on:
   push:
@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           git push origin ":refs/tags/v3.2180.0" || true
-          for minor in $(seq 2170 2196); do
+          for minor in $(seq 2174 2195); do
             version="v3.$minor.0"
             sha="$(git log --format=%H --grep="^Release $version$" -1)"
             echo "$version $sha"
