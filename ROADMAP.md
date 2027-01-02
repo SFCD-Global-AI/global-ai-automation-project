@@ -632,3 +632,5 @@ Grand queue increment 503: Harbour wall visitor depth (plan/simulation) — v3.2
 Grand queue increment 504: Pier visitor depth (plan/simulation) — v3.2193.0 (local snapshot, awaiting publication).
 
 Grand queue increment 505: Promenade visitor depth (plan/simulation) — v3.2194.0 (local snapshot, awaiting publication).
+
+Grand queue increment 506: Bandstand park depth (plan/simulation) — v3.2195.0 (local snapshot, awaiting publication).

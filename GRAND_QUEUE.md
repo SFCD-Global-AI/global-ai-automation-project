@@ -1161,3 +1161,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 504. [x] Increment 504: Pier visitor depth (plan/simulation) — v3.2193.0, 25 new tests, snapshot.
 
 505. [x] Increment 505: Promenade visitor depth (plan/simulation) — v3.2194.0, 25 new tests, snapshot.
+
+506. [x] Increment 506: Bandstand park depth (plan/simulation) — v3.2195.0, 25 new tests, snapshot.
