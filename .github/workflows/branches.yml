@@ -1,0 +1,28 @@
+name: Release branches
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/branches.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  branches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create release target branches
+        run: |
+          set -euo pipefail
+          git push origin ":refs/tags/v3.2180.0" || true
+          for minor in $(seq 2170 2196); do
+            version="v3.$minor.0"
+            sha="$(git log --format=%H --grep="^Release $version$" -1)"
+            echo "$version $sha"
+            git push origin "$sha:refs/heads/release-$version"
+          done
