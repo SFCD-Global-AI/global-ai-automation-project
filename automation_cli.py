@@ -914,6 +914,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("dune-slack-reserve-depth", help="dune slack reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("reedbed-reserve-depth", help="reedbed reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("fen-reserve-depth", help="fen reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("raised-bog-reserve-depth", help="raised bog reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2391,6 +2392,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "fen-reserve-depth":
             import automation_fen_reserve_depth as _m
             _print_json({"catalog": _m.fen_reserve_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "raised-bog-reserve-depth":
+            import automation_raised_bog_reserve_depth as _m
+            _print_json({"catalog": _m.raised_bog_reserve_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),
