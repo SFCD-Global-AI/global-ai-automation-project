@@ -554,3 +554,5 @@ Grand queue increment 464: Alpine hut depth (plan/simulation) — v3.2153.0 (loc
 Grand queue increment 465: Mountain refuge depth (plan/simulation) — v3.2154.0 (local snapshot, awaiting publication).
 
 Grand queue increment 466: Ski patrol support depth (plan/simulation) — v3.2155.0 (local snapshot, awaiting publication).
+
+Grand queue increment 467: Snowshoe trail depth (plan/simulation) — v3.2156.0 (local snapshot, awaiting publication).
