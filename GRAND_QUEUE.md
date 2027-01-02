@@ -1173,3 +1173,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 510. [x] Increment 510: Sensory garden depth (plan/simulation) — v3.2199.0, 25 new tests, snapshot.
 
 511. [x] Increment 511: Therapeutic garden depth (plan/simulation) — v3.2200.0, 25 new tests, snapshot.
+
+512. [x] Increment 512: Rooftop garden depth (plan/simulation) — v3.2201.0, 25 new tests, snapshot.

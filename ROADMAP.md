@@ -644,3 +644,5 @@ Grand queue increment 509: Pocket park depth (plan/simulation) — v3.2198.0 (lo
 Grand queue increment 510: Sensory garden depth (plan/simulation) — v3.2199.0 (local snapshot, awaiting publication).
 
 Grand queue increment 511: Therapeutic garden depth (plan/simulation) — v3.2200.0 (local snapshot, awaiting publication).
+
+Grand queue increment 512: Rooftop garden depth (plan/simulation) — v3.2201.0 (local snapshot, awaiting publication).
