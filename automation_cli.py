@@ -918,6 +918,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("blanket-bog-reserve-depth", help="blanket bog reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("chalk-grassland-reserve-depth", help="chalk grassland reserve depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("limestone-pavement-visitor-depth", help="limestone pavement visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("ancient-hedgerow-visitor-depth", help="ancient hedgerow visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2407,6 +2408,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "limestone-pavement-visitor-depth":
             import automation_limestone_pavement_visitor_depth as _m
             _print_json({"catalog": _m.limestone_pavement_visitor_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "ancient-hedgerow-visitor-depth":
+            import automation_ancient_hedgerow_visitor_depth as _m
+            _print_json({"catalog": _m.ancient_hedgerow_visitor_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),
