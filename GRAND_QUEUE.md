@@ -1149,3 +1149,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 498. [x] Increment 498: Mill pond visitor depth (plan/simulation) — v3.2187.0, 25 new tests, snapshot.
 
 499. [x] Increment 499: Canal towpath visitor depth (plan/simulation) — v3.2188.0, 25 new tests, snapshot.
+
+500. [x] Increment 500: Lock keeper visitor depth (plan/simulation) — v3.2189.0, 25 new tests, snapshot.
