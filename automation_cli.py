@@ -924,6 +924,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("mill-pond-visitor-depth", help="mill pond visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("canal-towpath-visitor-depth", help="canal towpath visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("lock-keeper-visitor-depth", help="lock keeper visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
+    sub.add_parser("aqueduct-visitor-depth", help="aqueduct visitor depth (plan/simulation): plan/simulation only, named responsible person, red tasks professional/owner-only")
     sub.add_parser("area-batches", help="closing plan-template-only "
                    "areas batch A: family/children, office, "
                    "fishing/aquaculture, mental wellbeing "
@@ -2431,6 +2432,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "lock-keeper-visitor-depth":
             import automation_lock_keeper_visitor_depth as _m
             _print_json({"catalog": _m.lock_keeper_visitor_depth_catalog(), "self_check": _m.run_all_tests()})
+        elif args.command == "aqueduct-visitor-depth":
+            import automation_aqueduct_visitor_depth as _m
+            _print_json({"catalog": _m.aqueduct_visitor_depth_catalog(), "self_check": _m.run_all_tests()})
         elif args.command == "area-batches":
             import automation_area_batches as batches
             _print_json({"catalog": batches.area_batches_catalog(),

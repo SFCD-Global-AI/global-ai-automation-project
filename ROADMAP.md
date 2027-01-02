@@ -622,3 +622,5 @@ Grand queue increment 498: Mill pond visitor depth (plan/simulation) — v3.2187
 Grand queue increment 499: Canal towpath visitor depth (plan/simulation) — v3.2188.0 (local snapshot, awaiting publication).
 
 Grand queue increment 500: Lock keeper visitor depth (plan/simulation) — v3.2189.0 (local snapshot, awaiting publication).
+
+Grand queue increment 501: Aqueduct visitor depth (plan/simulation) — v3.2190.0 (local snapshot, awaiting publication).
