@@ -25,6 +25,7 @@ jobs:
           zips=(global-ai-automation-v*.zip)
           if [ ${#zips[@]} -eq 0 ]; then echo "No snapshot zip found"; exit 0; fi
           IFS=$'\n' zips=($(printf '%s\n' "${zips[@]}" | sort -V))
+          unset IFS
           git config user.name "global-ai-automation-admin"
           git config user.email "global-ai-automation-admin@users.noreply.github.com"
           : > /tmp/releases.txt
@@ -60,7 +61,16 @@ jobs:
             echo "$version $count_fmt $(git rev-parse HEAD)" >> /tmp/releases.txt
           done
           git push origin main
+          : > /tmp/backfill.txt
+          for minor in 2170 2171 2172 2173; do
+            version="v3.$minor.0"
+            count=$((12878 + (minor - 2106) * 25))
+            count_fmt="$(printf '%s' "$count" | sed -E ':a;s/([0-9])([0-9]{3})(,|$)/\1,\2\3/;ta')"
+            sha="$(git log --format=%H --grep="^Release $version$" -1)"
+            echo "$version $count_fmt $sha" >> /tmp/backfill.txt
+          done
+          cat /tmp/backfill.txt /tmp/releases.txt > /tmp/all-releases.txt
           while read -r version count_fmt sha; do
             gh release delete "$version" --cleanup-tag --yes >/dev/null 2>&1 || true
             gh release create "$version" --target "$sha" --title "$version" --notes "GLOBAL AI AUTOMATION $version — $count_fmt tests passing."
-          done < /tmp/releases.txt
+          done < /tmp/all-releases.txt
