@@ -558,3 +558,5 @@ Grand queue increment 466: Ski patrol support depth (plan/simulation) — v3.215
 Grand queue increment 467: Snowshoe trail depth (plan/simulation) — v3.2156.0 (local snapshot, awaiting publication).
 
 Grand queue increment 468: Community orchard depth (plan/simulation) — v3.2157.0 (local snapshot, awaiting publication).
+
+Grand queue increment 469: Allotment gardens depth (plan/simulation) — v3.2158.0 (local snapshot, awaiting publication).
