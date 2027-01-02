@@ -604,3 +604,5 @@ Grand queue increment 489: Reedbed reserve depth (plan/simulation) — v3.2178.0
 Grand queue increment 490: Fen reserve depth (plan/simulation) — v3.2179.0 (local snapshot, awaiting publication).
 
 Grand queue increment 491: Raised bog reserve depth (plan/simulation) — v3.2180.0 (local snapshot, awaiting publication).
+
+Grand queue increment 492: Blanket bog reserve depth (plan/simulation) — v3.2181.0 (local snapshot, awaiting publication).
