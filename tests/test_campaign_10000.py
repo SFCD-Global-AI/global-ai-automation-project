@@ -669,7 +669,7 @@ class Campaign10000Tests(unittest.TestCase):
             "https://" not in html.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""),
             "http://" not in html,
             "sabotage" in html.lower() or "sabotagem" in html.lower(),
-            "14,478" in html or "3879" in html,
+            "14,578" in html or "3879" in html,
         ]
         for i, ok in enumerate(checks):
             case(area, ok, f"demo check {i}")

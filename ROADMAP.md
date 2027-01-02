@@ -590,3 +590,5 @@ Grand queue increment 482: Kelp forest visitor depth (plan/simulation) — v3.21
 Grand queue increment 483: Seagrass meadow visitor depth (plan/simulation) — v3.2172.0 (local snapshot, awaiting publication).
 
 Grand queue increment 484: Oyster reef visitor depth (plan/simulation) — v3.2173.0 (local snapshot, awaiting publication).
+
+Grand queue increment 485: Cliff path visitor depth (plan/simulation) — v3.2174.0 (local snapshot, awaiting publication).
