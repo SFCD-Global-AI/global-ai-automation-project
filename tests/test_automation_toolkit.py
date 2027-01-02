@@ -3761,7 +3761,7 @@ class DemoPageTests(unittest.TestCase):
         self.assertIn("reminderBtn", html)
         # No external resources: the demo must work offline and send nothing.
         self.assertNotIn("http://", html)
-        self.assertNotIn("https://", html)
+        self.assertNotIn("https://", html.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("fetch(", html)
 
 

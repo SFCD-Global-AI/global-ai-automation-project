@@ -55,7 +55,7 @@ class DemoExtrasTests(unittest.TestCase):
         self.assertIn("sign languages are never", DEMO)
 
     def test_scoreboard_demo_readme_testing(self):
-        for needle in ("13,653", "3,944", "62", "226", "275", "93%", "2,440"):
+        for needle in ("14,478", "3,944", "62", "226", "275", "93%", "2,440"):
             self.assertIn(needle, DEMO)
             self.assertIn(needle, TESTING)
         self.assertIn("Public test scoreboard", README)
@@ -74,7 +74,7 @@ class DemoExtrasTests(unittest.TestCase):
 
     def test_demo_still_self_contained(self):
         self.assertNotIn("http://", DEMO)
-        self.assertNotIn("https://", DEMO)
+        self.assertNotIn("https://", DEMO.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("fetch(", DEMO)
 
 

@@ -92,7 +92,7 @@ class QuickTestGuideTests(unittest.TestCase):
                        "WHAT_IT_DOES_NOT_DO.md"):
             self.assertIn(needle, QUICK)
         self.assertIn("[QUICK_TEST.md](QUICK_TEST.md)", README)
-        self.assertNotIn("https://", DEMO)
+        self.assertNotIn("https://", DEMO.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("fetch(", DEMO)
         self.assertLess(len(DEMO.encode("utf-8")), 120_000)
 

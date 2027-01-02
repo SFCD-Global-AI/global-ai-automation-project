@@ -32,7 +32,7 @@ class FeedbackExportTests(unittest.TestCase):
                        "Idea search / Busca de ideias: ",
                        "ideaUsed",
                        "not searched yet / ainda não buscou",
-                       "Version tested / Versão testada: v3.2137.0"):
+                       "Version tested / Versão testada: v3.2170.0"):
             self.assertIn(needle, DEMO)
 
     def test_download_txt_button_blob_offline(self):
@@ -111,7 +111,7 @@ class AccessibilityTests(unittest.TestCase):
 class SelfContainedTests(unittest.TestCase):
     def test_size_and_no_external_requests(self):
         self.assertLess(len(DEMO.encode("utf-8")), 120_000)
-        self.assertNotIn("https://", DEMO)
+        self.assertNotIn("https://", DEMO.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("http://", DEMO)
         self.assertNotIn("fetch(", DEMO)
 

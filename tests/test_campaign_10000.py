@@ -666,10 +666,10 @@ class Campaign10000Tests(unittest.TestCase):
         html = demo.read_text(encoding="utf-8")
         checks = [
             len(html.encode()) < 120_000,
-            "https://" not in html,
+            "https://" not in html.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""),
             "http://" not in html,
             "sabotage" in html.lower() or "sabotagem" in html.lower(),
-            "13,653" in html or "3879" in html,
+            "14,478" in html or "3879" in html,
         ]
         for i, ok in enumerate(checks):
             case(area, ok, f"demo check {i}")

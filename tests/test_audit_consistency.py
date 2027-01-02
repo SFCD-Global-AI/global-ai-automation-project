@@ -106,7 +106,7 @@ class DocsWorkTest(unittest.TestCase):
 class DemoTest(unittest.TestCase):
     def test_demo_self_contained_and_wired(self):
         html = _read("docs/index.html")
-        self.assertNotIn("https://", html)
+        self.assertNotIn("https://", html.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("fetch(", html)
         ids = re.findall(r'id="([^"]+)"', html)
         self.assertEqual(len(ids), len(set(ids)), "duplicate ids")

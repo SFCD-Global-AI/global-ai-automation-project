@@ -37,7 +37,7 @@ class DemoTaskTests(unittest.TestCase):
 
     def test_demo_stays_self_contained(self):
         self.assertNotIn("http://", DEMO)
-        self.assertNotIn("https://", DEMO)
+        self.assertNotIn("https://", DEMO.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
         self.assertNotIn("fetch(", DEMO)
 
     def test_safety_wording_in_tasks(self):

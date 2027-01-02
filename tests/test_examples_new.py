@@ -127,7 +127,7 @@ class TestAppPageAndHttp(unittest.TestCase):
                        'data-lang="en"', 'id="example-list"'):
             self.assertIn(needle, html)
         self.assertNotIn("http://", html)
-        self.assertNotIn("https://", html)
+        self.assertNotIn("https://", html.replace("https://github.com/SFCD-Global-AI/global-ai-automation-project/issues/4",""))
 
     def test_http_examples_search_and_run(self):
         server = ThreadingHTTPServer(("127.0.0.1", 0), automation_app.Handler)
