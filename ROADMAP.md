@@ -624,3 +624,5 @@ Grand queue increment 499: Canal towpath visitor depth (plan/simulation) — v3.
 Grand queue increment 500: Lock keeper visitor depth (plan/simulation) — v3.2189.0 (local snapshot, awaiting publication).
 
 Grand queue increment 501: Aqueduct visitor depth (plan/simulation) — v3.2190.0 (local snapshot, awaiting publication).
+
+Grand queue increment 502: Viaduct visitor depth (plan/simulation) — v3.2191.0 (local snapshot, awaiting publication).

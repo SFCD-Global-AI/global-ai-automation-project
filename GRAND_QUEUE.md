@@ -1153,3 +1153,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 500. [x] Increment 500: Lock keeper visitor depth (plan/simulation) — v3.2189.0, 25 new tests, snapshot.
 
 501. [x] Increment 501: Aqueduct visitor depth (plan/simulation) — v3.2190.0, 25 new tests, snapshot.
+
+502. [x] Increment 502: Viaduct visitor depth (plan/simulation) — v3.2191.0, 25 new tests, snapshot.
