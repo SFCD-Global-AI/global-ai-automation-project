@@ -1165,3 +1165,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 506. [x] Increment 506: Bandstand park depth (plan/simulation) — v3.2195.0, 25 new tests, snapshot.
 
 507. [x] Increment 507: Village green depth (plan/simulation) — v3.2196.0, 25 new tests, snapshot.
+
+508. [x] Increment 508: Market cross visitor depth (plan/simulation) — v3.2197.0, 25 new tests, snapshot.
