@@ -598,3 +598,5 @@ Grand queue increment 486: Shingle beach visitor depth (plan/simulation) — v3.
 Grand queue increment 487: Salt pan visitor depth (plan/simulation) — v3.2176.0 (local snapshot, awaiting publication).
 
 Grand queue increment 488: Dune slack reserve depth (plan/simulation) — v3.2177.0 (local snapshot, awaiting publication).
+
+Grand queue increment 489: Reedbed reserve depth (plan/simulation) — v3.2178.0 (local snapshot, awaiting publication).
