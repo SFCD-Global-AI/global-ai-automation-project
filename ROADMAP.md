@@ -584,3 +584,5 @@ Grand queue increment 479: Whale watching shore depth (plan/simulation) — v3.2
 Grand queue increment 480: Tide pool visitor depth (plan/simulation) — v3.2169.0 (local snapshot, awaiting publication).
 
 Grand queue increment 481: Demo feedback link depth (plan/simulation) — v3.2170.0 (local snapshot, awaiting publication).
+
+Grand queue increment 482: Kelp forest visitor depth (plan/simulation) — v3.2171.0 (local snapshot, awaiting publication).
