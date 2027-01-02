@@ -1097,3 +1097,5 @@ Total queued items: 317 (81-317), then keep adding: more categories from the 10,
 472. [x] Increment 472: Night sky reserve depth (plan/simulation) — v3.2161.0, 25 new tests, snapshot.
 
 473. [x] Increment 473: Dark sky park depth (plan/simulation) — v3.2162.0, 25 new tests, snapshot.
+
+474. [x] Increment 474: Bird observatory depth (plan/simulation) — v3.2163.0, 25 new tests, snapshot.
