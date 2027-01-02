@@ -580,3 +580,5 @@ Grand queue increment 477: Otter sanctuary visitor depth (plan/simulation) — v
 Grand queue increment 478: Seal colony visitor depth (plan/simulation) — v3.2167.0 (local snapshot, awaiting publication).
 
 Grand queue increment 479: Whale watching shore depth (plan/simulation) — v3.2168.0 (local snapshot, awaiting publication).
+
+Grand queue increment 480: Tide pool visitor depth (plan/simulation) — v3.2169.0 (local snapshot, awaiting publication).
