@@ -572,3 +572,5 @@ Grand queue increment 473: Dark sky park depth (plan/simulation) — v3.2162.0 (
 Grand queue increment 474: Bird observatory depth (plan/simulation) — v3.2163.0 (local snapshot, awaiting publication).
 
 Grand queue increment 475: Bat roost visitor depth (plan/simulation) — v3.2164.0 (local snapshot, awaiting publication).
+
+Grand queue increment 476: Beaver wetland visitor depth (plan/simulation) — v3.2165.0 (local snapshot, awaiting publication).
