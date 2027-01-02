@@ -576,3 +576,5 @@ Grand queue increment 475: Bat roost visitor depth (plan/simulation) — v3.2164
 Grand queue increment 476: Beaver wetland visitor depth (plan/simulation) — v3.2165.0 (local snapshot, awaiting publication).
 
 Grand queue increment 477: Otter sanctuary visitor depth (plan/simulation) — v3.2166.0 (local snapshot, awaiting publication).
+
+Grand queue increment 478: Seal colony visitor depth (plan/simulation) — v3.2167.0 (local snapshot, awaiting publication).
