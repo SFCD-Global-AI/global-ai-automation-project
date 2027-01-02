@@ -560,3 +560,5 @@ Grand queue increment 467: Snowshoe trail depth (plan/simulation) — v3.2156.0 
 Grand queue increment 468: Community orchard depth (plan/simulation) — v3.2157.0 (local snapshot, awaiting publication).
 
 Grand queue increment 469: Allotment gardens depth (plan/simulation) — v3.2158.0 (local snapshot, awaiting publication).
+
+Grand queue increment 470: Rain garden depth (plan/simulation) — v3.2159.0 (local snapshot, awaiting publication).
