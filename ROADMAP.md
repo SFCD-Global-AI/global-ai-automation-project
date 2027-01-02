@@ -600,3 +600,5 @@ Grand queue increment 487: Salt pan visitor depth (plan/simulation) — v3.2176.
 Grand queue increment 488: Dune slack reserve depth (plan/simulation) — v3.2177.0 (local snapshot, awaiting publication).
 
 Grand queue increment 489: Reedbed reserve depth (plan/simulation) — v3.2178.0 (local snapshot, awaiting publication).
+
+Grand queue increment 490: Fen reserve depth (plan/simulation) — v3.2179.0 (local snapshot, awaiting publication).
